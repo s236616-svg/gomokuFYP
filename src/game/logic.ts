@@ -453,7 +453,7 @@ export function findBestMove(
 
   const depthMap: Record<Difficulty, number> = { Easy: 0, Medium: 1, Hard: 6};
   const randomnessMap: Record<Difficulty, number> = { Easy: 0.3, Medium: 0, Hard: 0 };
-  const maxCandidatesMap: Record<Difficulty, number> = { Easy: 5, Medium: 14, Hard: 14 };
+  const maxCandidatesMap: Record<Difficulty, number> = { Easy: 4, Medium: 9, Hard: 14 };
   const timeMap: Record<Difficulty, number> = { Easy: 200, Medium: 500, Hard: 1500 }; // 毫秒
   const vcfDepthMap: Record<Difficulty, number> = { Easy: 1, Medium: 6, Hard: 12 };
 
